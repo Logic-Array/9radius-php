@@ -1,0 +1,11 @@
+parameters:
+    level: 8
+    # The SDK supports PHP 7.4 to 8.4: analyse against the oldest so that
+    # newer-only syntax and functions are reported.
+    phpVersion:
+        min: 70400
+        max: 80499
+    paths:
+        - src
+        - tests
+    treatPhpDocTypesAsCertain: false
